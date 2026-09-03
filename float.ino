@@ -49,8 +49,8 @@ String liveLogBuffer = "";
 // ==========================================
 // --- MOTOR & HARDWARE PINS ---
 // ==========================================
-const int dirPin  = 4;
-const int stepPin = 16;
+const int dirPin  = 10;
+const int stepPin = 12;
 int motorSpeed = 2000; 
 
 #define BUTTON_PIN_1 19    // Bottom / Sinking limit
